@@ -1,0 +1,136 @@
+<!doctype html>
+<html lang="ko">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>Bella | HOME</title>
+
+  <link rel="stylesheet" href="./style1.css" />
+</head>
+
+<body>
+
+  <!-- 상단 -->
+  <header class="topbar">
+    <a class="logo" href="./index.html">HELLO WORLD</a>
+  </header>
+
+
+  <main>
+
+    <!-- 프로필 영역 -->
+    <section class="profile">
+
+      <img
+        class="profile-image"
+        src="./image.png"
+        alt="Bella profile"
+      />
+
+
+      <div class="profile-info">
+        <h1>Bella</h1>
+
+        <p>Business · AI · Web Development</p>
+      </div>
+
+
+      <!-- 음악 플레이어 -->
+      <div class="music-banner">
+
+        <button
+          class="close-btn"
+          onclick="this.parentElement.style.display='none'"
+        >
+          ×
+        </button>
+
+
+        <img
+          class="album-cover"
+          src="./cherry.png"
+          alt="Cherry album cover"
+        />
+
+
+        <div class="music-content">
+
+          <div class="music-info">
+            <p class="now-playing">NOW PLAYING</p>
+
+            <h3>Breeze!</h3>
+
+            <p class="artist">Kali Uchis</p>
+          </div>
+
+
+          <audio controls>
+            <source
+              src="./Kali Uchis - Breeze! (Audio).mp3"
+              type="audio/mpeg"
+            />
+          </audio>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <section class="vibe-box">
+
+      <input type="checkbox" id="likeToggle" class="like-toggle">
+    
+      <div class="vibe-text">
+        <p class="vibe-label">VIBE CHECK</p>
+        <p class="vibe-question">feeling this page?</p>
+      </div>
+    
+      <label for="likeToggle" class="like-btn">
+        ♡ LIKE THIS PAGE
+      </label>
+    
+    
+      <div class="like-notification">
+    
+        <div>
+          <strong>♡ VIBE CHECK</strong>
+          <p>Thanks for the love.</p>
+        </div>
+    
+        <label for="likeToggle" class="notification-close">
+          ×
+        </label>
+    
+      </div>
+    
+    </section>
+    <!-- 포스트 메뉴 -->
+ <section class="post-box">
+    <section class="posts">
+
+      <a class="post-card about" href="./about.html">
+        ABOUT
+      </a>
+
+      <a class="post-card motto" href="./motto.html">
+        MOTTO
+      </a>
+
+      <a class="post-card goals" href="./goals.html">
+        GOALS
+      </a>
+
+      <a class="post-card contact" href="./contact.html">
+        CONTACT
+      </a>
+
+    </section>
+
+  </main>
+
+</body>
+
+</html>
